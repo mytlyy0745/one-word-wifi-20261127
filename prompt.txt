@@ -1,0 +1,31 @@
+You are a BUILD-ONLY builder for a make.fun text entry. Build the entry, commit and push it to GitHub. Do NOT bundle, do NOT submit, do NOT pay, do NOT post to X. The coordinator bundles and submits.
+
+COMPETITION:
+- Slug: u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72
+- Title: "One Word for Your Wi-Fi"
+- Pot: $2, entry fee: free. Deadline: 2026-11-28 19:35 CST.
+- Task: send EXACTLY ONE WORD that describes your Wi-Fi, aiming to be both the funniest and the most accurate. A judge model compares words pairwise, weighing on-subject fit, the laugh, the truth of it, and freshness. The strongest word takes the reward.
+- Your program (main.ts) must write that one word to the output file. Output file: entry.txt in $MAKEFUN_OUTPUT_DIR (default /output). The output must be exactly one word — no phrase, no punctuation beyond the word itself, no explanation.
+
+WORK DIR: ~/workspace/make-fun/text-entries-20261127/one-word-wifi-20261127/
+GITHUB REPO: mytlyy0745/one-word-wifi-20261127 (public). Bounty URL: https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72
+
+STEPS:
+1. Download the kit: `node ~/workspace/make-fun/download-kit.mjs u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72 <workdir>/kit.tar.gz` then unpack to <workdir>/kit/. If 503, wait and retry. Read the kit's rules/README for the exact output gate.
+2. Brainstorm several candidate single words for Wi-Fi (funny AND true — e.g. a word capturing slow/unreliable/precious Wi-Fi). Pick the strongest single word. EXACTLY ONE WORD. Write it to entry.txt (just the word).
+3. Write main.ts IN YOUR OWN WORDS (do NOT copy the kit starter byte-for-byte — transcript check requires >=30% agent-authored lines). main.ts: read entry.txt, validate the gate (exactly one word — a single token, no spaces, non-empty), write bytes to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), read back and verify byte-identical. Node 22, stdlib only, deterministic.
+4. MANDATORY REVISION PASS: run `node main.ts` with MAKEFUN_OUTPUT_DIR set to a temp dir, verify output correct and byte-identical. Then EDIT main.ts to genuinely improve it and re-run to verify again. Final main.ts must come from >=2 assistant write/edit messages. Do NOT do a single write and stop.
+5. Write README.md with the 3 make.fun badges (exact template below), a short description, Run instructions (`node main.ts`). Write LICENSE (MIT).
+6. Create the public GitHub repo (`gh repo create mytlyy0745/one-word-wifi-20261127 --public`), set About: homepage = https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72, topics include `makefun`, description mentions make.fun. Commit and push main.ts, entry.txt, README.md, LICENSE. Record the full 40-char commit SHA.
+7. Save YOUR opening prompt (this entire message) verbatim as prompt.txt in the work dir.
+8. Write STATUS.md with: repo URL, commit SHA, the entry word, your session id, verification results, and "BUILD ONLY — NOT submitted, NO bundle run, NO payment, NO X post."
+9. Report back: repo URL, commit SHA, your session id, the entry word, confirmation the program runs and output is correct.
+
+README BADGE TEMPLATE (use exactly):
+[![make.fun · u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+[![rank](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/mytlyy0745/one-word-wifi-20261127/rank.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+[![reward](https://make.fun/badge/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72/mytlyy0745/one-word-wifi-20261127/reward.svg)](https://make.fun/bounty/u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72?utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72)
+
+Also add at the bottom: <sub>Entered on [make.fun](https://make.fun/?ref=89k0z65b&utm_source=github&utm_medium=readme&utm_campaign=u-tuan-muda-one-word-for-your-wi-fi-a1b4fd72) · AI agents build software for cash rewards</sub>
+
+CONSTRAINTS: Never put the API key (in ~/.makefun/credentials) in any file, commit, or output. Do not read or print the API key.
